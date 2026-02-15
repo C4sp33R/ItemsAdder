@@ -1,0 +1,2 @@
+# ItemsAdder
+Posílá hráčům
